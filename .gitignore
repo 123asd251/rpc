@@ -1,0 +1,32 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.prefs
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 编译产物
+out/
+build/
+
+# 临时文件
+*.tmp
+~$*
+
+# 日志
+logs/
